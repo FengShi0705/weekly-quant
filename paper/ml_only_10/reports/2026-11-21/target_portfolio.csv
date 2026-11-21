@@ -1,0 +1,11 @@
+rank,ticker,name,country,sector,score,target_weight,target_value_GBP,held
+1,IFX.DE,Infineon,DE,Tech,0.486,0.098,867.07,True
+4,ODFL,Old Dominion Freight,US,Industrials,0.466,0.098,867.07,True
+8,PANW,Palo Alto Networks,US,Tech,0.445,0.098,867.07,True
+16,GLE.PA,Societe Generale,FR,Financials,0.399,0.098,867.07,True
+17,AMAT,Applied Materials,US,Tech,0.395,0.098,867.07,True
+43,LRCX,Lam Research,US,Tech,0.265,0.098,867.07,True
+45,KER.PA,Kering,FR,ConsDisc,0.259,0.098,867.07,True
+87,BAYN.DE,Bayer,DE,Health,0.106,0.098,867.07,True
+91,MU,Micron Technology,US,Tech,0.089,0.098,867.07,True
+106,TXN,Texas Instruments,US,Tech,0.054,0.098,867.07,True

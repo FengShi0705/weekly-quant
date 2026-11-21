@@ -1,7 +1,2 @@
 signal_date,ticker,side,shares,reason
-2026-11-13,AAL.L,buy,2.2891,resize
-2026-11-13,AMD,buy,0.3031,resize
-2026-11-13,BBVA.MC,buy,10.639,resize
-2026-11-13,CAT,buy,0.2016,resize
-2026-11-13,LRCX,buy,0.6458,resize
-2026-11-13,MU,buy,0.3441,resize
+2026-11-20,ISP.MI,sell,28.1141,resize

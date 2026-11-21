@@ -1,0 +1,2 @@
+side,ticker,name,country,shares,ref_price_local,quote_ccy,est_value_GBP,est_cost_GBP,reason
+SELL,ISP.MI,Intesa Sanpaolo,IT,28.1141,5.901,EUR,139.07,0.35,resize
