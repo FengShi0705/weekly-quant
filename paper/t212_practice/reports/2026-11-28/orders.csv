@@ -1,0 +1,3 @@
+side,ticker,name,country,shares,ref_price_local,quote_ccy,est_value_GBP,est_cost_GBP,reason
+SELL,AMD,Advanced Micro Devices,US,1.64,424.54,USD,531.19,1.34,exit
+BUY,WPP.L,WPP,UK,145.8074,411.7,GBp,600.29,3.6,enter

@@ -24,3 +24,4 @@ signal_date,exec_date,ticker,side,shares,price_GBP,value_GBP,cost_GBP,reason
 2026-11-13,2026-11-16,CAT,buy,0.1757,431.6499,75.84,0.19,resize
 2026-11-13,2026-11-16,LRCX,buy,0.5629,159.5203,89.79,0.22,resize
 2026-11-13,2026-11-16,MU,buy,0.2999,544.0321,163.16,0.41,resize
+2026-11-20,2026-11-23,ISP.MI,sell,28.1141,4.8914,137.52,0.34,resize

@@ -1,0 +1,3 @@
+side,ticker,name,country,shares,ref_price_local,quote_ccy,est_value_GBP,est_cost_GBP,reason
+SELL,TXN,Texas Instruments,US,4.7047,281.85,USD,1011.66,2.55,exit
+BUY,GLEN.L,Glencore,UK,193.4099,465.85,GBp,901.0,5.41,enter

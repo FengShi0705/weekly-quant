@@ -35,10 +35,11 @@ At each weekend run, both valued at Friday's close.
 | 2026-11-07 |       9259.66 |     9366.37 |      -106.71 |
 | 2026-11-14 |       9870.05 |    10049    |      -178.99 |
 | 2026-11-21 |       8990.59 |     9072.81 |       -82.22 |
+| 2026-11-28 |       9177.32 |     9323.94 |      -146.62 |
 
 ## Holdings that differ
 
-Valued at the 2026-11-20 close. Lists stocks held in only one account, and stocks in both whose share counts are more than 5% apart (smaller gaps from fill prices and rounding are left out).
+Valued at the 2026-11-27 close. Lists stocks held in only one account, and stocks in both whose share counts are more than 5% apart (smaller gaps from fill prices and rounding are left out).
 
 Both accounts hold the same stocks.
 
