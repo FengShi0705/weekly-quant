@@ -1,3 +1,4 @@
 signal_date,ticker,side,shares,reason
-2026-11-27,TXN,sell,4.7047,exit
-2026-11-27,GLEN.L,buy,193.4099,enter
+2026-12-04,MU,sell,1.6271,exit
+2026-12-04,PANW,sell,1.2463,resize
+2026-12-04,WPP.L,buy,230.881,enter

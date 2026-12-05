@@ -1,0 +1,11 @@
+rank,ticker,name,country,sector,score,target_weight,target_value_GBP,held
+1,WPP.L,WPP,UK,Comms,0.48,0.098,965.78,False
+8,IFX.DE,Infineon,DE,Tech,0.433,0.098,965.78,True
+9,GLEN.L,Glencore,UK,Materials,0.427,0.098,965.78,True
+20,PANW,Palo Alto Networks,US,Tech,0.363,0.098,965.78,True
+22,GLE.PA,Societe Generale,FR,Financials,0.358,0.098,965.78,True
+27,ODFL,Old Dominion Freight,US,Industrials,0.343,0.098,965.78,True
+44,AMAT,Applied Materials,US,Tech,0.261,0.098,965.78,True
+52,LRCX,Lam Research,US,Tech,0.221,0.098,965.78,True
+67,KER.PA,Kering,FR,ConsDisc,0.165,0.098,965.78,True
+87,BAYN.DE,Bayer,DE,Health,0.113,0.098,965.78,True

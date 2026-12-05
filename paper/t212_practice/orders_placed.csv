@@ -17,3 +17,8 @@ signal_date,sent_on,ticker,t212_ticker,quantity,order_id,status
 2026-11-06,2026-11-07,BAYN.DE,BAYNd_EQ,-4.383,57700657255.0,sent
 2026-11-27,2026-11-28,AMD,AMD_US_EQ,-1.64,58750415381.0,sent
 2026-11-27,2026-11-30,WPP.L,WPPl_EQ,145.8,58850371414.0,sent
+2026-12-04,2026-12-05,MU,MU_US_EQ,-0.9867,59100458332.0,sent
+2026-12-04,2026-12-05,PANW,PANW_US_EQ,-0.788,59100458334.0,sent
+2026-12-04,2026-12-05,TXN,TXN_US_EQ,-3.1365,59100458336.0,sent
+2026-12-04,2026-12-05,ENI.MI,ENI_BE_EQ,30.419,,"error: HTTP 400: {""type"":""/api-errors/insufficient-free-for-stocks-buy"",""title"":""Error while placing the order"",""status"":400,""detail"":""Insufficient funds"",""traceId"":""16883cdb26a55f3e47e2d1d12633bf58""}"
+2026-12-04,2026-12-05,TGT,TGT_US_EQ,4.611,,"error: HTTP 400: {""type"":""/api-errors/insufficient-free-for-stocks-buy"",""title"":""Error while placing the order"",""status"":400,""detail"":""Insufficient funds"",""traceId"":""58743f6b3d49bc00eac2a4b7c95958e4""}"

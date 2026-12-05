@@ -1,0 +1,6 @@
+side,ticker,name,country,shares,ref_price_local,quote_ccy,est_value_GBP,est_cost_GBP,reason
+SELL,MU,Micron Technology,US,0.9867,727.08,USD,553.31,1.39,exit
+SELL,PANW,Palo Alto Networks,US,0.788,466.61,USD,283.58,0.71,resize
+SELL,TXN,Texas Instruments,US,3.1365,282.19,USD,682.63,1.72,exit
+BUY,ENI.MI,Eni,IT,30.4197,24.79,EUR,628.9,2.83,enter
+BUY,TGT,Target,US,4.611,176.84,USD,628.89,1.57,enter

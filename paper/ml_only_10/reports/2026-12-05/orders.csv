@@ -1,0 +1,4 @@
+side,ticker,name,country,shares,ref_price_local,quote_ccy,est_value_GBP,est_cost_GBP,reason
+SELL,MU,Micron Technology,US,1.6271,727.08,USD,912.43,2.3,exit
+SELL,PANW,Palo Alto Networks,US,1.2463,466.61,USD,448.52,1.13,resize
+BUY,WPP.L,WPP,UK,230.881,418.3,GBp,965.78,5.79,enter

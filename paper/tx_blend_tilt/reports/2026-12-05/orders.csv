@@ -1,0 +1,2 @@
+side,ticker,name,country,shares,ref_price_local,quote_ccy,est_value_GBP,est_cost_GBP,reason
+BUY,AAL.L,Anglo American,UK,6.3066,3552.0,GBp,224.01,1.34,resize

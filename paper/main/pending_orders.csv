@@ -1,3 +1,6 @@
 signal_date,ticker,side,shares,reason
-2026-11-27,AMD,sell,1.64,exit
-2026-11-27,WPP.L,buy,147.963,enter
+2026-12-04,MU,sell,0.9867,exit
+2026-12-04,PANW,sell,0.7647,resize
+2026-12-04,TXN,sell,3.1365,exit
+2026-12-04,ENI.MI,buy,30.8248,enter
+2026-12-04,TGT,buy,4.6725,enter
