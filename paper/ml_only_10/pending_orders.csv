@@ -1,4 +1,5 @@
 signal_date,ticker,side,shares,reason
-2026-12-04,MU,sell,1.6271,exit
-2026-12-04,PANW,sell,1.2463,resize
-2026-12-04,WPP.L,buy,230.881,enter
+2026-12-11,AMAT,buy,0.6491,resize
+2026-12-11,BAYN.DE,buy,1.7003,resize
+2026-12-11,IFX.DE,buy,2.1221,resize
+2026-12-11,LRCX,buy,0.9052,resize

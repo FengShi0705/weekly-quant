@@ -1,6 +1,6 @@
 # Trading 212 Practice vs simulation (main)
 
-**18 fills.** Value-weighted cost per trade: real **154 bps** (price vs the day's close +131 bps + fees 23 bps) against the model's **36 bps**: 4.2x the model (the go-live rule asks for no more than about 2x).
+**23 fills.** Value-weighted cost per trade: real **115 bps** (price vs the day's close +94 bps + fees 21 bps) against the model's **33 bps**: 3.5x the model (the go-live rule asks for no more than about 2x).
 
 Price vs close is noisy for any single trade (orders sent at the weekend fill at the open, the model assumes the close); only the average over many trades means much.
 
@@ -23,7 +23,12 @@ Price vs close is noisy for any single trade (orders sent at the weekend fill at
 | 2026-10-16    | 2026-10-19 | UBSG.SW  | buy    |  18.022  |      636.77 |          -61.4 |            15.1 |            -46.3 |             25   |
 | 2026-11-06    | 2026-11-09 | BAYN.DE  | sell   |   4.383  |      201.1  |          286.1 |            14.9 |            301   |             25   |
 | 2026-11-27    | 2026-11-30 | AMD      | sell   |   1.64   |      545.17 |         -122.5 |            15   |           -107.5 |             25.2 |
-| 2026-11-27    | 2026-11-30 | WPP.L    | buy    | 145.8    |      584.66 |           90.6 |             0   |             90.6 |             60   |
+| 2026-11-27    | 2026-11-30 | WPP.L    | buy    | 145.8    |      584.66 |           90.6 |             0   |             90.6 |             10   |
+| 2026-12-04    | 2026-12-07 | TXN      | sell   |   3.1365 |      667.4  |          -74.4 |            15   |            -59.4 |             25.2 |
+| 2026-12-04    | 2026-12-07 | PANW     | sell   |   0.788  |      286.85 |         -387.1 |            15   |           -372.1 |             25.2 |
+| 2026-12-04    | 2026-12-07 | MU       | sell   |   0.9867 |      517.77 |          -49.8 |            15.1 |            -34.8 |             25.2 |
+| 2026-12-04    | 2026-12-07 | ENI.MI   | buy    |  30.419  |      627.64 |           69.4 |            15   |             84.4 |             45   |
+| 2026-12-04    | 2026-12-07 | TGT      | buy    |   4.611  |      632.56 |          -27.4 |            15   |            -12.4 |             25   |
 
 ## Account value
 
@@ -39,13 +44,14 @@ At each weekend run, both valued at Friday's close.
 | 2026-11-21 |       8990.59 |     9072.81 |       -82.22 |
 | 2026-11-28 |       9177.32 |     9323.94 |      -146.62 |
 | 2026-12-05 |       9574.72 |     9754.3  |      -179.58 |
+| 2026-12-12 |       9264.46 |     9369.74 |      -105.28 |
 
 ## Holdings that differ
 
-Valued at the 2026-12-04 close. Lists stocks held in only one account, and stocks in both whose share counts are more than 5% apart (smaller gaps from fill prices and rounding are left out).
+Valued at the 2026-12-11 close. Lists stocks held in only one account, and stocks in both whose share counts are more than 5% apart (smaller gaps from fill prices and rounding are left out).
 
 Both accounts hold the same stocks.
 
 | ticker   | name   | held in   | Trading 212 shares   | simulated shares   |   Trading 212 value |   simulated value |   difference |
 |:---------|:-------|:----------|:---------------------|:-------------------|--------------------:|------------------:|-------------:|
-| CASH     |        |           |                      |                    |              272.59 |            383.23 |      -110.64 |
+| CASH     |        |           |                      |                    |              480.31 |            548.51 |        -68.2 |

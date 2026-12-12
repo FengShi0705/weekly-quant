@@ -1,2 +1,4 @@
 signal_date,ticker,side,shares,reason
-2026-12-04,AAL.L,buy,6.3066,resize
+2026-12-11,RR.L,sell,13.5619,resize
+2026-12-11,SAN.MC,sell,27.0225,resize
+2026-12-11,BAYN.DE,buy,3.0128,resize

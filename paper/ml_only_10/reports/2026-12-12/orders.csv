@@ -1,0 +1,5 @@
+side,ticker,name,country,shares,ref_price_local,quote_ccy,est_value_GBP,est_cost_GBP,reason
+BUY,AMAT,Applied Materials,US,0.6491,309.87,USD,155.83,0.39,resize
+BUY,BAYN.DE,Bayer,DE,1.7003,53.36,EUR,75.65,0.19,resize
+BUY,IFX.DE,Infineon,DE,2.1221,45.415,EUR,80.35,0.2,resize
+BUY,LRCX,Lam Research,US,0.9052,182.15,USD,127.74,0.32,resize

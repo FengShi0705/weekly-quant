@@ -1,0 +1,4 @@
+side,ticker,name,country,shares,ref_price_local,quote_ccy,est_value_GBP,est_cost_GBP,reason
+SELL,RR.L,Rolls-Royce,UK,13.5619,1424.6,GBp,193.2,0.19,resize
+SELL,SAN.MC,Banco Santander,ES,27.0225,10.342,EUR,233.01,0.58,resize
+BUY,BAYN.DE,Bayer,DE,3.0128,53.36,EUR,134.04,0.34,resize
