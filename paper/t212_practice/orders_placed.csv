@@ -24,3 +24,7 @@ signal_date,sent_on,ticker,t212_ticker,quantity,order_id,status
 2026-12-04,2026-12-07,TGT,TGT_US_EQ,4.611,59200626815.0,sent
 2026-12-11,2026-12-12,AMAT,AMAT_US_EQ,0.4016,59450707666.0,sent
 2026-12-11,2026-12-12,LRCX,LRCX_US_EQ,1.002,59450707668.0,sent
+2026-12-18,2026-12-19,AMAT,AMAT_US_EQ,-2.5203,59800406936.0,sent
+2026-12-18,2026-12-19,LRCX,LRCX_US_EQ,-4.2875,59800406938.0,sent
+2026-12-18,2026-12-19,BP.L,BPl_EQ,113.99,,"error: HTTP 400: {""type"":""/api-errors/insufficient-free-for-stocks-buy"",""title"":""Error while placing the order"",""status"":400,""detail"":""Insufficient funds"",""traceId"":""c1cd11f0c707c1ab694e7bb91b8f1a50""}"
+2026-12-18,2026-12-19,TTE.PA,FPp_EQ,9.688,,"error: HTTP 400: {""type"":""/api-errors/insufficient-free-for-stocks-buy"",""title"":""Error while placing the order"",""status"":400,""detail"":""Insufficient funds"",""traceId"":""3060e286edcd0aca8dfad92544b4b668""}"

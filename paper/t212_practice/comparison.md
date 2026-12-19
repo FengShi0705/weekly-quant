@@ -1,6 +1,6 @@
 # Trading 212 Practice vs simulation (main)
 
-**23 fills.** Value-weighted cost per trade: real **115 bps** (price vs the day's close +94 bps + fees 21 bps) against the model's **33 bps**: 3.5x the model (the go-live rule asks for no more than about 2x).
+**25 fills.** Value-weighted cost per trade: real **119 bps** (price vs the day's close +98 bps + fees 21 bps) against the model's **33 bps**: 3.6x the model (the go-live rule asks for no more than about 2x).
 
 Price vs close is noisy for any single trade (orders sent at the weekend fill at the open, the model assumes the close); only the average over many trades means much.
 
@@ -29,6 +29,8 @@ Price vs close is noisy for any single trade (orders sent at the weekend fill at
 | 2026-12-04    | 2026-12-07 | MU       | sell   |   0.9867 |      517.77 |          -49.8 |            15.1 |            -34.8 |             25.2 |
 | 2026-12-04    | 2026-12-07 | ENI.MI   | buy    |  30.419  |      627.64 |           69.4 |            15   |             84.4 |             45   |
 | 2026-12-04    | 2026-12-07 | TGT      | buy    |   4.611  |      632.56 |          -27.4 |            15   |            -12.4 |             25   |
+| 2026-12-11    | 2026-12-14 | AMAT     | buy    |   0.4016 |       96.22 |          380.5 |            14.5 |            395   |             25   |
+| 2026-12-11    | 2026-12-14 | LRCX     | buy    |   1.002  |      140.82 |          373.1 |            14.9 |            388   |             25   |
 
 ## Account value
 
@@ -45,13 +47,14 @@ At each weekend run, both valued at Friday's close.
 | 2026-11-28 |       9177.32 |     9323.94 |      -146.62 |
 | 2026-12-05 |       9574.72 |     9754.3  |      -179.58 |
 | 2026-12-12 |       9264.46 |     9369.74 |      -105.28 |
+| 2026-12-19 |       9509.59 |     9645.82 |      -136.23 |
 
 ## Holdings that differ
 
-Valued at the 2026-12-11 close. Lists stocks held in only one account, and stocks in both whose share counts are more than 5% apart (smaller gaps from fill prices and rounding are left out).
+Valued at the 2026-12-18 close. Lists stocks held in only one account, and stocks in both whose share counts are more than 5% apart (smaller gaps from fill prices and rounding are left out).
 
 Both accounts hold the same stocks.
 
 | ticker   | name   | held in   | Trading 212 shares   | simulated shares   |   Trading 212 value |   simulated value |   difference |
 |:---------|:-------|:----------|:---------------------|:-------------------|--------------------:|------------------:|-------------:|
-| CASH     |        |           |                      |                    |              480.31 |            548.51 |        -68.2 |
+| CASH     |        |           |                      |                    |              242.92 |            306.51 |       -63.59 |

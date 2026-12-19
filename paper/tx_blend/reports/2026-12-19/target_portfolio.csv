@@ -1,0 +1,16 @@
+rank,ticker,name,country,sector,score,target_weight,target_value_GBP,held
+3,STAN.L,Standard Chartered,UK,Financials,0.384,0.0653,629.26,True
+4,AMD,Advanced Micro Devices,US,Tech,0.383,0.0653,629.26,True
+5,BBVA.MC,BBVA,ES,Financials,0.368,0.0653,629.26,True
+6,MU,Micron Technology,US,Tech,0.335,0.0653,629.26,True
+8,UCG.MI,UniCredit,IT,Financials,0.319,0.0653,629.26,True
+9,AMAT,Applied Materials,US,Tech,0.311,0.0653,629.26,True
+12,AAL.L,Anglo American,UK,Materials,0.307,0.0653,629.26,True
+18,ISP.MI,Intesa Sanpaolo,IT,Financials,0.286,0.0653,629.26,True
+19,BAYN.DE,Bayer,DE,Health,0.284,0.0653,629.26,True
+21,LRCX,Lam Research,US,Tech,0.283,0.0653,629.26,True
+22,IFX.DE,Infineon,DE,Tech,0.28,0.0653,629.26,True
+23,SAN.MC,Banco Santander,ES,Financials,0.272,0.0653,629.26,True
+24,RR.L,Rolls-Royce,UK,Industrials,0.268,0.0653,629.26,True
+52,ANTO.L,Antofagasta,UK,Materials,0.175,0.0653,629.26,True
+65,CAT,Caterpillar,US,Industrials,0.147,0.0653,629.26,True

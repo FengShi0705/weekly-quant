@@ -1,0 +1,5 @@
+side,ticker,name,country,shares,ref_price_local,quote_ccy,est_value_GBP,est_cost_GBP,reason
+SELL,AMAT,Applied Materials,US,2.5499,328.26,USD,654.32,1.65,exit
+SELL,LRCX,Lam Research,US,4.3379,197.18,USD,668.64,1.69,exit
+BUY,BP.L,BP,UK,115.4411,545.9,GBp,630.19,3.78,enter
+BUY,TTE.PA,TotalEnergies,FR,9.8115,76.57,EUR,630.19,4.1,enter

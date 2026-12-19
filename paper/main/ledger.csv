@@ -22,3 +22,5 @@ signal_date,exec_date,ticker,side,shares,price_GBP,value_GBP,cost_GBP,reason
 2026-12-04,2026-12-07,TXN,sell,3.1365,211.2489,662.58,1.67,exit
 2026-12-04,2026-12-07,ENI.MI,buy,30.8248,20.422,629.5,2.83,enter
 2026-12-04,2026-12-07,TGT,buy,4.6725,137.6187,643.02,1.61,enter
+2026-12-11,2026-12-14,AMAT,buy,0.4312,230.1346,99.23,0.25,resize
+2026-12-11,2026-12-14,LRCX,buy,1.0524,135.0832,142.16,0.36,resize

@@ -1,3 +1,5 @@
 signal_date,ticker,side,shares,reason
-2026-12-11,AMAT,buy,0.4312,resize
-2026-12-11,LRCX,buy,1.0524,resize
+2026-12-18,AMAT,sell,2.5499,exit
+2026-12-18,LRCX,sell,4.3379,exit
+2026-12-18,BP.L,buy,115.4411,enter
+2026-12-18,TTE.PA,buy,9.8115,enter

@@ -1,0 +1,11 @@
+rank,ticker,name,country,sector,score,target_weight,target_value_GBP,held
+1,ENI.MI,Eni,IT,Energy,0.469,0.098,951.56,False
+2,BAYN.DE,Bayer,DE,Health,0.467,0.098,951.56,True
+4,WPP.L,WPP,UK,Comms,0.461,0.098,951.56,True
+15,GLEN.L,Glencore,UK,Materials,0.387,0.098,951.56,True
+27,GLE.PA,Societe Generale,FR,Financials,0.331,0.098,951.56,True
+50,IFX.DE,Infineon,DE,Tech,0.221,0.098,951.56,True
+60,ODFL,Old Dominion Freight,US,Industrials,0.174,0.098,951.56,True
+65,PANW,Palo Alto Networks,US,Tech,0.163,0.098,951.56,True
+132,KER.PA,Kering,FR,ConsDisc,-0.004,0.098,951.56,True
+142,LRCX,Lam Research,US,Tech,-0.038,0.098,951.56,True
