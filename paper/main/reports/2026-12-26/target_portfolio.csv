@@ -1,0 +1,16 @@
+rank,ticker,name,country,sector,score,target_weight,target_value_GBP,held
+1,TGT,Target,US,Staples,0.465,0.0653,638.29,True
+2,ENI.MI,Eni,IT,Energy,0.459,0.0653,638.29,True
+3,BAYN.DE,Bayer,DE,Health,0.432,0.0653,638.29,True
+4,BP.L,BP,UK,Energy,0.427,0.0653,638.29,True
+5,TTE.PA,TotalEnergies,FR,Energy,0.425,0.0653,638.29,True
+6,WPP.L,WPP,UK,Comms,0.423,0.0653,638.29,True
+13,BBVA.MC,BBVA,ES,Financials,0.277,0.0653,638.29,True
+17,INGA.AS,ING Group,NL,Financials,0.258,0.0653,638.29,True
+36,BNP.PA,BNP Paribas,FR,Financials,0.197,0.0653,638.29,True
+42,PANW,Palo Alto Networks,US,Tech,0.181,0.0653,638.29,True
+43,UBSG.SW,UBS Group,CH,Financials,0.177,0.0653,638.29,True
+53,RR.L,Rolls-Royce,UK,Industrials,0.166,0.0653,638.29,True
+79,IFX.DE,Infineon,DE,Tech,0.091,0.0653,638.29,True
+130,STAN.L,Standard Chartered,UK,Financials,-0.003,0.0653,638.29,True
+144,BARC.L,Barclays,UK,Financials,-0.043,0.0653,638.29,True

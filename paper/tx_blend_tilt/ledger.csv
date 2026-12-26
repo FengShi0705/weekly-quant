@@ -29,3 +29,5 @@ signal_date,exec_date,ticker,side,shares,price_GBP,value_GBP,cost_GBP,reason
 2026-12-11,2026-12-14,RR.L,sell,13.5619,14.142,191.79,0.19,resize
 2026-12-11,2026-12-14,SAN.MC,sell,27.0225,8.5747,231.71,0.58,resize
 2026-12-11,2026-12-14,BAYN.DE,buy,3.0128,46.7058,140.72,0.35,resize
+2026-12-18,2026-12-21,SAN.MC,sell,17.556,8.7142,152.99,0.38,resize
+2026-12-18,2026-12-21,ISP.MI,buy,41.3322,4.7298,195.49,0.88,resize
